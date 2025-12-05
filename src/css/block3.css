@@ -1,0 +1,59 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+.f1{
+    width: 350px;
+    height: 280px;
+    padding: 30px;
+    border-radius: 30px;
+    background-color: #F4F3F0;
+    color: #3A5F56;
+    font-size: 17px;
+}
+
+.form1{
+    display: flex;
+    justify-content: space-between;
+    padding: 55px;
+}
+
+.form2{
+    display: flex;
+    justify-content: space-between;
+    padding: 55px;
+}
+
+.form3 {
+    padding: 0 0 0 55px;
+}
+
+.s1{
+    list-style: none;
+    font-size: 16px;
+    margin: 0 0 8px -15px;
+   
+}
+
+.spisok{
+    width: 500px;
+    text-align: center;
+    padding: 0 0 0 450px;
+
+}
+
+.zik{
+    width: 270px;
+    margin: 60px 0px 0px 10px;
+    
+}
+
+.s2{
+    font-size: 22px;
+    margin: 0 0 8px -780px;
+    
+}
+
+.all{
+    font-family: "Lora";
+}
+.p{
+    text-align: center;
+}

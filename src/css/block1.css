@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+ul{
+    display: flex;
+    justify-content: space-between;
+    color: #3A5F56;
+    width: 500px;
+    margin: -10px 0 0px 950px ;
+    font-family: Open Sans;
+    
+}
+li{
+    list-style: none;
+
+}
+.korzina{
+    width: 70px;
+    height: 27px; 
+}
+.mirro{
+    font-weight: bold;
+    margin: 15px 0px 0px 0px ;
+    color: #3A5F56;
+}
+

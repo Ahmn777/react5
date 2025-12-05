@@ -1,0 +1,76 @@
+@import url('https://fonts.googleapis.com/css2?family=Lora:ital,wght@0,400..700;1,400..700&display=swap');
+.all_4 .f1{
+    width: 379px;
+    height: 438px;
+    padding: 30px;
+    border-radius: 30px;
+    background-color: #F4F3F0;
+    color: #3A5F56;
+    font-size: 17px;
+}
+.form1{
+    display: flex;
+    justify-content: space-between;
+    padding: 50px 0 0 5px;
+}
+
+.form2{
+    display: flex;
+    justify-content: space-between;
+    padding: 50px;
+}
+
+.form3 {
+    padding: 48px 0 0 5px;
+}
+
+
+.zik{
+    width: 170px;
+    margin: 10px 0 30px 0px;
+    
+}
+.preset{
+    margin: -15px 0 0px 100px;
+    color: #DB343B;
+}
+.all_4 .lorem{
+    margin: 30px 0 0px -100px;
+}
+.all_4 .li{
+    text-align: center;
+}
+.all{
+    font-family: "Lora";
+}
+.p{
+    text-align: center;
+}
+.photo4{
+    width: 379px;
+    height: 252px;
+}
+.photo5{
+    width: 379px;
+    height: 252px;
+    margin: 30px 0 0px -990px;
+}
+.photo6{
+    width: 379px;
+    height: 252px;
+}
+.mirror{
+    margin: 290px 0 0px -1230px;
+    
+}
+.volum{
+    margin: 340px 0 0px -1490px;
+    width: 400px;
+}
+.all_4 .spiski{
+    display: flex;
+    justify-content: space-between;
+    margin: 200px 0 0px -2900px;
+
+}
+

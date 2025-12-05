@@ -1,0 +1,52 @@
+.glav{
+    background-color: #292C32;
+    height: 779px;
+    width: 1550px;
+    
+}
+.pag{
+    margin:  0 0 -1400px;
+    color: white;
+    padding: 100px 0 0 -950px;
+    flex-direction: column;
+}
+.store{
+        margin:  0 0 -1400px;
+    color: white;
+    padding: 100px 0 0 0;
+    flex-direction: column;
+   
+}
+.preset{
+    margin: 2000px 0 0 -1400px;
+    color: white;
+    padding: 100px 0 0 -950px;
+    flex-direction: column;
+}
+.bus{
+    margin:  0 0 -1800px;
+    color: white;
+    padding: -1600px 0 0 -1550px;
+    flex-direction: column;
+}
+.uti{
+    margin:  0 0 1400px;
+    color: white;
+    padding: -100px 0 0 -950px;
+    flex-direction: column;
+}
+.inst{
+    width: 100px;
+    height: 50px;
+    margin: -800px 0 0 -1400px;
+
+}
+.news{
+    margin:  0 0 1400px;
+    color: white;
+    padding: -100px 0 0 -950px;
+    flex-direction: column;
+}
+.input{
+    margin:  0 0 1400px;
+}

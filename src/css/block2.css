@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+
+.ami{
+    width: 652px;
+    height: 753px;
+    margin: 0 0 0px 900px;
+    border-radius: 5%;
+}
+.James{
+    margin: -500px 0 0 0px;
+    color: #3A5F56;
+    font-family: Open Sans;
+}
+.lala{
+    width: 350px;
+    height: 700px;
+    margin: -500px 0 0 0 ;
+    padding: 0 0 0 170px;
+}
+.lorem{
+    width: 470px;
+    padding: 0 0 20px 0;
+    font-family: Open Sans;
+}
+.read{
+    width: 90px;
+    height: 40px;
+    background-color: #3A5F56;
+    color: aliceblue;
+    border: none;
+    border-radius: 8px;
+    font-family: Open Sans;
+}
